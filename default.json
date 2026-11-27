@@ -139,7 +139,7 @@
     {
       "description": "Skip minimum release age for packages we release, same as exclude-newer-package in uv",
       "matchDatasources": ["pypi"],
-      "matchPackageNames": ["bitcart", "tronpy", "trontxsize", "universalasync"],
+      "matchPackageNames": ["bitcart", "outbound-guard", "tronpy", "trontxsize", "universalasync"],
       "minimumReleaseAge": null
     },
     {
