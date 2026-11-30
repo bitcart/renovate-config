@@ -30,7 +30,7 @@ jobs:
       - name: Validate Renovate config
         env:
           # renovate: datasource=docker depName=ghcr.io/renovatebot/renovate
-          RENOVATE_IMAGE: 'ghcr.io/renovatebot/renovate:44.186.4@sha256:2bae955368b05fa2da61d4c813b92251fde0abc59b3e488f2f2cb3672da76cc2'
+          RENOVATE_IMAGE: 'ghcr.io/renovatebot/renovate:45.5.1@sha256:9af337e9d7e1ff160a3b53f1703b6f16e9e04781f746491760d125b67b9a05d4'
         run: |
           docker run --rm -v \
             "${GITHUB_WORKSPACE}:/workspace:ro" \
